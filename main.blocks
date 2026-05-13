@@ -1,0 +1,5 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><comment id="hE$5SHA/H[+0rr4#%!y|" x="792" y="-390" w="157" h="154" collapsed="true">1 Tonos si
+2 gas no
+3 pantalla no
+4 humedad y temperatura no
+5 hola no</comment><block type="pxt-on-start" id="0uM_cy-g95A`SVq*`q{Y" x="-165" y="-179"><statement name="HANDLER"><block type="music_set_built_in_speaker_enable" id="T$n1j2|_:oGbwu4}BsRh"><value name="enabled"><shadow type="toggleOnOff" id="D-D^i;[#{}ISsw|kqDR:"><field name="on">false</field></shadow></value></block></statement></block><block type="device_button_event" id="[$gp3X$(SPGL+o9llH7g" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="serial_writestring" id="aNc3?)22^4($+Sy{X-2v"><value name="text"><shadow type="text" id="+]0XI-o`9V*UvMnZ41d8"><field name="TEXT">Gas concentration:</field></shadow></value></block></statement></block></xml>
